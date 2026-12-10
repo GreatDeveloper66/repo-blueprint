@@ -1,17 +1,18 @@
 # STATUS — Repo Blueprint
 
-_Last updated: 2026-12-09 (hub setup; history rebuilt from git, confirmed by Adam)_
+_Last updated: 2026-12-09 (end of session)_
 
 ## Where I left off
 
-Last code change was 2026-09-08: version 1.0.2 with the new Repo Blueprint icon, committed and pushed to `master`. The extension still analyzes one file at a time (the active editor); no repository-level scanning exists yet. Version 1.0.2 was released to the Marketplace on 2026-09-08. Project hub docs were added and pushed on 2026-12-09. Known issues will be fixed and shipped in new releases.
+Stopped 2026-12-09 after setting up the project hub. All docs are committed and pushed (`master` at `5e9c520`, up to date with origin); the Claude Project instructions are set. No code changes yet. Version 1.0.2 is live on the Marketplace (released 2026-09-08). The extension still analyzes one file at a time; no repository-level scanning exists yet. Next session starts the bug-fix work for 1.0.3.
 
 ## Next step
 
-1. Add real unit tests for `analyzeFile()` (one fixture per language) so the regex fixes below can be checked.
-2. Fix the quick bugs in Known issues (Windows file name, keybinding clash, webview HTML).
-3. Release the fixes as 1.0.3 (bump version, CHANGELOG, README release notes, `vsce publish`).
-4. Start the first repo-level feature on a branch: `feature/workspace-scan`, a command that walks the workspace, runs `analyzeFile` on each supported file, and shows totals.
+1. Create branch `fix/1.0.3-bugs`.
+2. Add real unit tests for `analyzeFile()` (one fixture per language) so the regex fixes below can be checked.
+3. Fix the quick bugs in Known issues (Windows file name, keybinding clash, webview HTML).
+4. Release the fixes as 1.0.3 (bump version, CHANGELOG, README release notes, `vsce publish`).
+5. Start the first repo-level feature on a branch: `feature/workspace-scan`, a command that walks the workspace, runs `analyzeFile` on each supported file, and shows totals.
 
 ## Open branches
 
@@ -56,7 +57,7 @@ No feature branches exist locally or on the remote.
 
 ## Session log
 
-- 2026-12-09: Project hub set up (CLAUDE.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/extension-surface.md, .gitattributes) pushed, and synced to the Claude Project. Confirmed 1.0.2 is live on the Marketplace.
+- 2026-12-09: Project hub set up (CLAUDE.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/extension-surface.md, .gitattributes) pushed, and synced to the Claude Project. Confirmed 1.0.2 is live on the Marketplace; Project instructions set. Bug fixes deferred to next session.
 - 2026-09-08: v1.0.2 released to the Marketplace, added Repo Blueprint icon.
 - 2026-09-01: Rebranded File Stats Panel to Repo Blueprint, v1.0.0/1.0.1. (from git history)
 - 2026-08-21: Import name extraction, File Stats Panel v2.1.0. (from git history)
