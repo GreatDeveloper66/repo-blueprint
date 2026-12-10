@@ -86,3 +86,13 @@ repository-level insight:
 #### 1.0.0
 
 * Initial release
+
+## Development
+
+```powershell
+npm install
+npm run watch   # then press F5 in VS Code to launch the Extension Development Host
+npm test
+```
+
+Project docs: [STATUS](STATUS.md) · [ROADMAP](ROADMAP.md) · [DECISIONS](DECISIONS.md) · [Extension surface](docs/extension-surface.md)

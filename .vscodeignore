@@ -12,3 +12,11 @@ vsc-extension-quickstart.md
 **/*.map
 **/*.ts
 **/.vscode-test.*
+
+# Project docs (not shipped in the .vsix)
+docs/**
+CLAUDE.md
+STATUS.md
+ROADMAP.md
+DECISIONS.md
+.gitattributes
