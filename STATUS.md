@@ -1,16 +1,16 @@
 # STATUS — Repo Blueprint
 
-_Last updated: 2026-12-09 (hub setup; rebuilt from code and git history, correct if wrong)_
+_Last updated: 2026-12-09 (hub setup; history rebuilt from git, confirmed by Adam)_
 
 ## Where I left off
 
-Last code change was 2026-09-08: version 1.0.2 with the new Repo Blueprint icon, committed and pushed to `master`. The extension still analyzes one file at a time (the active editor); no repository-level scanning exists yet. A `repo-blueprint-1.0.2.vsix` is built locally. Whether 1.0.2 is published to the Marketplace is unconfirmed.
+Last code change was 2026-09-08: version 1.0.2 with the new Repo Blueprint icon, committed and pushed to `master`. The extension still analyzes one file at a time (the active editor); no repository-level scanning exists yet. Version 1.0.2 was released to the Marketplace on 2026-09-08. Project hub docs were added and pushed on 2026-12-09. Known issues will be fixed and shipped in new releases.
 
 ## Next step
 
-1. Commit the new project docs (`CLAUDE.md`, `STATUS.md`, `ROADMAP.md`, `DECISIONS.md`, `docs/`, `.gitattributes`, `.gitignore`).
-2. Add real unit tests for `analyzeFile()` (one fixture per language) so the regex fixes below can be checked.
-3. Fix the quick bugs in Known issues (Windows file name, keybinding clash, webview HTML).
+1. Add real unit tests for `analyzeFile()` (one fixture per language) so the regex fixes below can be checked.
+2. Fix the quick bugs in Known issues (Windows file name, keybinding clash, webview HTML).
+3. Release the fixes as 1.0.3 (bump version, CHANGELOG, README release notes, `vsce publish`).
 4. Start the first repo-level feature on a branch: `feature/workspace-scan`, a command that walks the workspace, runs `analyzeFile` on each supported file, and shows totals.
 
 ## Open branches
@@ -25,7 +25,7 @@ No feature branches exist locally or on the remote.
 
 | Repo | Main branch | Last change | Deployed? |
 |---|---|---|---|
-| repo-blueprint | `master` | 2026-09-08 `0d236b0` "update package-lock.json" | Marketplace status unconfirmed (local `.vsix` 1.0.2 exists) |
+| repo-blueprint | `master` | 2026-12-09 project hub docs | Yes, Marketplace 1.0.2 (released 2026-09-08) |
 
 ## What works
 
@@ -56,8 +56,8 @@ No feature branches exist locally or on the remote.
 
 ## Session log
 
-- 2026-12-09: Project hub set up (CLAUDE.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/extension-surface.md, .gitattributes) and synced to the Claude Project.
-- 2026-09-08: v1.0.2, added Repo Blueprint icon. (from git history)
+- 2026-12-09: Project hub set up (CLAUDE.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/extension-surface.md, .gitattributes) pushed, and synced to the Claude Project. Confirmed 1.0.2 is live on the Marketplace.
+- 2026-09-08: v1.0.2 released to the Marketplace, added Repo Blueprint icon.
 - 2026-09-01: Rebranded File Stats Panel to Repo Blueprint, v1.0.0/1.0.1. (from git history)
 - 2026-08-21: Import name extraction, File Stats Panel v2.1.0. (from git history)
 - 2026-05-01 to 2026-06-12: Initial build: analyzer, stats panel, variable/export counts, SonarQube cleanup. (from git history)

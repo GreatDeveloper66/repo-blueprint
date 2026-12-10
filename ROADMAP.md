@@ -2,13 +2,14 @@
 
 ## Now (finish what's in flight)
 
-- [ ] Commit the project hub docs
+- [x] Commit the project hub docs
 - [ ] Unit tests for `analyzeFile()` with one fixture per language (JS, TS, Java, Python)
 - [ ] Fix file name on Windows (`path.basename`)
 - [ ] Pick a non-conflicting keybinding (for example `Ctrl+Alt+B`), or drop it
 - [ ] Fix webview HTML (stray `>`, unclosed `stat-grid`) and escape names
 - [ ] Fix TS function regex matching `if`/`for`/`while`; add Python variable name capture
-- [ ] Confirm Marketplace status of 1.0.2; tidy CHANGELOG headings and README release notes
+- [ ] Tidy CHANGELOG headings and README release notes (add 1.0.2)
+- [ ] Ship the fixes above as 1.0.3
 
 ## Next (repo-level scanning, the core of the product)
 

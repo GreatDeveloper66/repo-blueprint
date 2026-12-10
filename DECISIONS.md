@@ -1,6 +1,6 @@
 # DECISIONS — Repo Blueprint
 
-Newest first. Dates before 2026-12-09 are rebuilt from git history; correct if wrong.
+Newest first. Dates before 2026-12-09 come from git history.
 
 ## 2026-12-09 — Single-repo project hub
 
